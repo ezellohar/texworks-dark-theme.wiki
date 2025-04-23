@@ -47,4 +47,4 @@ A dark-themed version of `syntax-patterns.txt` is also included in the [dark the
 ## Showcase
 Here's a comparison between light and dark theme TeXworks.
 
-<img src="https://github.com/user-attachments/assets/3b127ca2-e0ca-470f-a06b-060df11c75f8" alt="Comparison between light and dark theme TeXworks" width="35%" height="35%">
+<img src="https://github.com/user-attachments/assets/3b127ca2-e0ca-470f-a06b-060df11c75f8" alt="Comparison between light and dark theme TeXworks" width="50%" height="50%">
