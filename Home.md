@@ -43,3 +43,6 @@ TeXworks uses a file called `syntax-patterns.txt` to control syntax highlighting
 The default file is designed for light backgrounds, so it’s recommended to replace or edit it to match the dark theme.
 
 A dark-themed version of `syntax-patterns.txt` is also included in the [dark theme repository](https://github.com/ezellohar/texworks-dark-theme).
+
+
+![Comparison between light and dark theme TeXworks](https://github.com/user-attachments/assets/f5d8ce7b-4be3-4303-886f-f9ba830528f0)
