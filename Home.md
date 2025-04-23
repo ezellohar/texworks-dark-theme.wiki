@@ -44,6 +44,7 @@ The default file is designed for light backgrounds, so it’s recommended to rep
 
 A dark-themed version of `syntax-patterns.txt` is also included in the [dark theme repository](https://github.com/ezellohar/texworks-dark-theme).
 
-<img src="[URL](https://github.com/user-attachments/assets/3b127ca2-e0ca-470f-a06b-060df11c75f8)" alt="Comparison between light and dark theme TeXworks" width="50%" height="50%">
+## Showcase
+Here's a comparison between light and dark theme TeXworks.
 
-![Comparison between light and dark theme TeXworks](https://github.com/user-attachments/assets/3b127ca2-e0ca-470f-a06b-060df11c75f8)
+<img src="https://github.com/user-attachments/assets/3b127ca2-e0ca-470f-a06b-060df11c75f8" alt="Comparison between light and dark theme TeXworks" width="35%" height="35%">
