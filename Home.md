@@ -30,7 +30,7 @@ alias texworks='texworks -stylesheet "/path/to/darkbg.css"'
 
 ## Step 2: Download the Stylesheet and Resources
 
-You can find the `darkbg.css` file on the [dark theme GitHub repository](https://github.com/ezellohar/texworks-dark-theme). The download includes a `res` folder containing several vector images used by the TeXworks UI.
+You can find the `darkbg.css` file on the [dark theme GitHub repository](https://github.com/ezellohar/texworks-dark-theme). The repository includes a `res` folder to download, containing several images used by the TeXworks UI.
 
 > **Note:** When applying a custom stylesheet, you must also provide replacement images for certain UI elements (e.g., arrows, icons). Without these, TeXworks may display missing elements as dots or squares.
 
