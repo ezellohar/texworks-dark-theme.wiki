@@ -20,6 +20,17 @@ Create a shortcut to `texworks.exe`, then:
 1. Right-click the shortcut and select **Properties**.
 2. In the **Target** field, add the `-stylesheet` option as shown above.
 
+This will create a shortcut that will open a dark themed TeXworks you execute it. When you directly open a `.tex` file instead though the program will still be clear themed. To fix this, you need to change a key in the Windows registry.
+
+1. Open `regedit.exe` as an administrator, then go to `Computer\HKEY_CLASSES_ROOT\<software name>\shell\open\command`\
+`<software name>` depends on your installed LaTeX package:
+   - TeXlive users should look for something like `<TL.TeXworks.edit.yyyy>` where `yyyy` is the year of the distribution
+   - MiKTeX users should look for something like `<MiKTeX.tex.v.v>` where `v.v` is the current version number
+2. Once you are in the `command` key, add or edit the string value adding the `-stylesheet` option as shown above. Please make sure to keep the `"%1"` at the end of the string:
+```bash
+<texworks_path>\texworks.exe -stylesheet "<stylesheet_path>\darkbg.css" "%1"
+```
+
 ### On Linux and macOS:
 
 You can create a shell alias in your terminal configuration file (e.g., `.bashrc`, `.zshrc`; macOS uses `.profile`), like this:
